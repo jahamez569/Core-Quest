@@ -1,0 +1,8 @@
+# Tells Netlify there is nothing to build, and to always hand out the newest files.
+[build]
+  publish = "."
+  command = ""
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
